@@ -1,0 +1,11 @@
+this is the info:
+Slide 1: Dashboard (about 15 s) "Meet the AI Calling Agent from teleGlobal. It phones your leads, talks naturally, and books the meeting. The dashboard shows every call live, with totals, outcomes and a 14-day trend."
+Slide 2: Make a Call (about 13 s) "Starting a call takes seconds. Enter the number, add the name the agent should greet, choose a persona for sales, cloud, healthcare or finance, and press Call now."
+Slide 3: Call Directory (about 12 s) "Keep your contacts in the Call Directory. Import a CSV or Excel file, search the list, and call anyone with one click."
+Slide 4: Campaigns (about 14 s) "For bigger lists, run a campaign. Choose the contacts and persona, set how many calls run at once, and pause, resume or stop at any time."
+Slide 5: Communication Logs (about 16 s) "Every call is recorded in the logs. Open one to see an AI summary with sentiment, and the full conversation between the agent and the caller. Outcomes like meeting booked or callback are labelled automatically."
+Slide 6: Analytics (about 12 s) "Analytics shows what the calls deliver: meetings booked, conversion, transfers to humans, caller sentiment, and volume by persona."
+Slide 7: Handoff Agents (about 13 s) "When a caller wants a person, the call transfers to your team. Agents ring in priority order, and if one is busy, the next is tried."
+Slide 8: CRM (about 12 s) "When a call ends, the qualified lead is sent to your CRM or automation tool. Each call shows whether the push succeeded."
+Slide 9: Security (about 12 s) "The Security page shows the masked caller ID, the features enabled, and the deployment's security posture, with traffic encrypted and secrets managed."
+Slide 10: Economics and pilot (about 18 s) "The platform's indicative running cost is a few rupees per call. We suggest a two-week pilot: connect your number and script in week one, run about a thousand live calls in week two, and then compare answer rate, meetings and cost per lead. Let's pick a use case and a start date."
